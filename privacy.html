@@ -13,7 +13,7 @@
 </head>
 <body>
 <h1>WattWork privacy policy</h1>
-<p class="sub">Last updated 2 December 2026. <a href="index.html">WattWork home</a></p>
+<p class="sub">Last updated 2 December 2026 (music control added). <a href="index.html">WattWork home</a></p>
 
 <p>WattWork is a personal Android app for Concept2 erg training. It has no server and no accounts of its own. This
 page explains what it reads, where that data goes and how to stop it.</p>
@@ -38,18 +38,28 @@ summarised (for example per day or per week) and sent only to Claude as above. I
 never sold, and never used for advertising.</p>
 
 <h2>Google / YouTube (YouTube API Services)</h2>
-<p>WattWork uses YouTube API Services. If the user connects YouTube Music in Settings &gt; Music, Google signs them in
+<p>WattWork uses YouTube API Services. If the user connects YouTube Music in Settings &gt; DJ &amp; music, Google signs them in
 and gives WattWork an access token for the <code>youtube</code> scope, kept encrypted on the phone. With it WattWork:</p>
 <ul>
   <li>searches YouTube for the artist and title of each song the DJ picks;</li>
   <li>creates and updates one private playlist per workout ("WattWork · &lt;workout&gt;") in the user's account;</li>
   <li>when the DJ asks, reads the user's liked music and own playlists (read-only) and sends a summary (artists,
-    song titles, playlist names) to Claude so the DJ can learn the user's taste.</li>
+    song titles, playlist names) to Claude so the DJ can learn the user's taste;</li>
+  <li>when the user picks one of their own playlists for a workout, lists their playlist names and reads that
+    playlist's song titles (read-only); the pick (playlist name and id) is kept with the workout on the phone and in
+    the user's own backups.</li>
 </ul>
 <p>WattWork does not share YouTube data with anyone else, does not store it beyond a song-search cache and the
 playlist ids on the phone, and does not use it for advertising. By connecting YouTube the user agrees to the
 <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; Google's handling of the data is covered by the
 <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Music control ("Start music with my first stroke")</h2>
+<p>If the user allows it, WattWork uses Android's notification access only to see and control the YouTube Music
+app's player: after "Cue music" it pauses YouTube Music at the first song, plays it on the user's first stroke and
+pauses it if they stop rowing mid-workout. WattWork reads no notifications, controls no other app, and keeps or
+sends nothing about what is playing (only its own on-phone log notes each play and pause). The access can be
+removed at any time in Android's notification access settings.</p>
 
 <h2>Concept2 Logbook</h2>
 <p>If the user signs in to the Concept2 Logbook, WattWork uploads the results of sessions to it. Nothing else is
@@ -59,7 +69,9 @@ sent to Concept2.</p>
 <ul>
   <li>Switch any Health Connect option off in Settings (what it read is forgotten at once), or remove WattWork's
     access in Health Connect's own settings.</li>
-  <li>Disconnect YouTube Music in Settings &gt; Music, which revokes WattWork's access at Google; access can also be
+  <li>Turn off "Start music with my first stroke" in Settings &gt; DJ &amp; music, or remove WattWork's notification
+    access in Android's settings.</li>
+  <li>Disconnect YouTube Music in Settings &gt; DJ &amp; music, which revokes WattWork's access at Google; access can also be
     removed at <a href="https://myaccount.google.com/permissions">Google Account &gt; Third-party connections</a>.
     Playlists stay in the YouTube library until the user deletes them.</li>
   <li>Uninstalling WattWork deletes everything it stored on the phone.</li>

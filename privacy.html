@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WattWork privacy policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #1b1f24; background: #fff; }
+  h2 { margin-top: 1.8rem; font-size: 1.15rem; }
+  a { color: #0b57d0; }
+  .sub { color: #555; }
+</style>
+</head>
+<body>
+<h1>WattWork privacy policy</h1>
+<p class="sub">Last updated 2 December 2026. <a href="index.html">WattWork home</a></p>
+
+<p>WattWork is a personal Android app for Concept2 erg training. It has no server and no accounts of its own. This
+page explains what it reads, where that data goes and how to stop it.</p>
+
+<h2>Data kept on the phone</h2>
+<p>Workouts, recorded sessions, settings and chat history are stored on the phone. Keys and sign-in tokens (the
+Anthropic API key, the Concept2 Logbook sign-in and the YouTube sign-in) are encrypted with the Android Keystore and
+are never included in backups.</p>
+
+<h2>Claude (Anthropic)</h2>
+<p>The coach and the DJ are Claude models reached through Anthropic's API with the user's own API key. When they need
+it, WattWork sends them the relevant training data: workouts, session results, plans, and, only where the user has
+switched it on, summaries from Health Connect and YouTube as described below. Anthropic's handling of that data is
+covered by <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>.</p>
+
+<h2>Health Connect</h2>
+<p>Every Health Connect option is off until the user switches it on in Settings &gt; Health Connect. With them on,
+WattWork can write each erg session as a workout, and read sleep, heart-rate variability, resting and all-day heart
+rate, weight and body composition, workouts from other apps, steps, and vitals such as VO2 max, blood oxygen,
+breathing rate, blood pressure and skin temperature. Data read from Health Connect is held in the phone's memory only,
+summarised (for example per day or per week) and sent only to Claude as above. It is never sent to Google or YouTube,
+never sold, and never used for advertising.</p>
+
+<h2>Google / YouTube (YouTube API Services)</h2>
+<p>WattWork uses YouTube API Services. If the user connects YouTube Music in Settings &gt; Music, Google signs them in
+and gives WattWork an access token for the <code>youtube</code> scope, kept encrypted on the phone. With it WattWork:</p>
+<ul>
+  <li>searches YouTube for the artist and title of each song the DJ picks;</li>
+  <li>creates and updates one private playlist per workout ("WattWork · &lt;workout&gt;") in the user's account;</li>
+  <li>when the DJ asks, reads the user's liked music and own playlists (read-only) and sends a summary (artists,
+    song titles, playlist names) to Claude so the DJ can learn the user's taste.</li>
+</ul>
+<p>WattWork does not share YouTube data with anyone else, does not store it beyond a song-search cache and the
+playlist ids on the phone, and does not use it for advertising. By connecting YouTube the user agrees to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; Google's handling of the data is covered by the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>Concept2 Logbook</h2>
+<p>If the user signs in to the Concept2 Logbook, WattWork uploads the results of sessions to it. Nothing else is
+sent to Concept2.</p>
+
+<h2>Turning it off and deleting data</h2>
+<ul>
+  <li>Switch any Health Connect option off in Settings (what it read is forgotten at once), or remove WattWork's
+    access in Health Connect's own settings.</li>
+  <li>Disconnect YouTube Music in Settings &gt; Music, which revokes WattWork's access at Google; access can also be
+    removed at <a href="https://myaccount.google.com/permissions">Google Account &gt; Third-party connections</a>.
+    Playlists stay in the YouTube library until the user deletes them.</li>
+  <li>Uninstalling WattWork deletes everything it stored on the phone.</li>
+</ul>
+
+<h2>Contact</h2>
+<p>WattWork is a private app used by its developer. Questions can be raised as an issue on
+<a href="https://github.com/coopsnakes/wattwork-site/issues">github.com/coopsnakes/wattwork-site</a>.</p>
+</body>
+</html>
